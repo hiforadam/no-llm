@@ -1,5 +1,8 @@
 # Minimal Nonlinear Collision Engine (v2) — With Text Generation
 
+**⚠️ License: Non-Commercial Use Only**  
+This software is licensed under a non-commercial license. Commercial use is prohibited. See [LICENSE](LICENSE) for details.
+
 This is the minimal implementation of the system you described, **with text generation**:
 
 - No tokenization
